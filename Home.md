@@ -10,6 +10,6 @@ Welcome to the Epic Race wiki!
     - `suspense` if there are 2 laps remaining or 2 minutes left
     - `win` if you win the race
     - `lose` if you lose the race
-    - `w_with_sweat` if you win the race and you made more than 7 overtakes
+    - `w_with_sweat` if you win the race and you made more than 5 overtakes
 - Create a folder in /SoundPacks and put your songs in it
 - Join a session and select your pack in the first slider
